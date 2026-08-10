@@ -1,0 +1,70 @@
+name: flutter_week1
+description: "Second-Hand Mobile Shop Management, Inventory, QR & Billing System (Windows Desktop)"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  font_awesome_flutter: ^10.8.0
+
+  # State Management
+  provider: ^6.1.1
+
+  # Local Database (offline only)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  path_provider: ^2.1.2
+  path: ^1.9.0
+
+  # Offline QR / barcode generation (no network, no cloud service).
+  # Already resolved as a transitive dependency of `pdf`; promoted to a
+  # direct dependency because the QR label layer uses it explicitly.
+  barcode: ^2.2.9
+
+  # Salted hashing for the local admin credential
+  crypto: ^3.0.7
+
+  # Windows folder picker for Backup & Restore
+  file_selector: ^1.0.3
+
+  # Charts
+  fl_chart: ^0.66.0
+
+  # Camera barcode scanner (mobile platforms only; Windows uses an HID
+  # handheld scanner, see services/scanner/qr_scanner_service.dart)
+  mobile_scanner: ^3.5.7
+
+  # Image Picker (optional mobile photo)
+  image_picker: ^1.0.7
+
+  # PDF document generation (QR labels, 80mm receipts, A4 invoices)
+  pdf: ^3.10.4
+
+  # Printer discovery + direct printing to a selected Windows printer
+  printing: ^5.11.0
+
+  # Sharing
+  share_plus: ^7.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

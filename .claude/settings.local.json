@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Select-String -Path \"D:\\\\billing\\\\pubspec.lock\" -Pattern '^\\\\s{2}\\(barcode|crypto|printing|pdf|file_selector|path|win32|image|ffi|archive|mobile_scanner|image_picker|share_plus|collection\\):' -Context 0,3 | ForEach-Object { $_.Line; $_.Context.PostContext })",
+      "PowerShell(Get-Content \"D:\\\\billing\\\\.flutter-plugins-dependencies\" -Raw | ForEach-Object { $_.Substring\\(0,[Math]::Min\\(1500,$_.Length\\)\\) })",
+      "PowerShell(foreach\\($d in 'assets\\\\images','assets\\\\icons','assets\\\\fonts'\\){ $p=\"D:\\\\billing\\\\$d\"; if\\(-not\\(Test-Path $p\\)\\){New-Item -ItemType Directory -Force -Path $p|Out-Null; \"created $d\"} else {\"exists $d\"} })"
+    ]
+  }
+}
